@@ -20,7 +20,7 @@
   "devDependencies": {
     "@babel/core": "^7.1.2",
     "@babel/preset-env": "^7.1.0",
-    "@storybook/vue": "^5.3.13",
+    "@storybook/vue": "^7.6.24",
     "@vue/babel-preset-app": "^3.12.1",
     "@vue/cli": "^3.2.1",
     "@vue/cli-service-global": "^3.1.2",
@@ -42,7 +42,7 @@
     "vue": "^2.5.17"
   },
   "dependencies": {
-    "fabric": "^4.2.0",
+    "fabric": "^7.2.0",
     "tui-image-editor": "^3.14.2"
   }
 }
